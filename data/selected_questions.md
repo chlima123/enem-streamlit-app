@@ -1,58 +1,22 @@
 # Questões selecionadas
 
-- ano: 2019
-  questao: 140
-
-- ano: 2019
-  questao: 162
-
-- ano: 2019
-  questao: 109
+- ano: 2020
+  questao: 141
 
 - ano: 2020
-  questao: 144
-
-- ano: 2020
-  questao: 154
-
-- ano: 2020
-  questao: 113
-
-- ano: 2020
-  questao: 153
-
-- ano: 2020
-  questao: 99
+  questao: 163
 
 - ano: 2021
-  questao: 107
+  questao: 179
 
 - ano: 2022
-  questao: 173
+  questao: 142
 
 - ano: 2022
-  questao: 166
-
-- ano: 2023
-  questao: 100
-
-- ano: 2023
-  questao: 124
+  questao: 155
 
 - ano: 2024
-  questao: 136
+  questao: 138
 
-- ano: 2024
-  questao: 148
-
-- ano: 2024
-  questao: 99
-
-- ano: 2024
-  questao: 119
-
-- ano: 2024
-  questao: 146
-
-- ano: 2024
-  questao: 120
+- ano: 2025
+  questao: 155
